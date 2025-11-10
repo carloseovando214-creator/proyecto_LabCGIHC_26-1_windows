@@ -1,0 +1,282 @@
+# 3ds Max Wavefront OBJ Exporter v0.99 - (c)2007 guruware
+# File Created: 25.10.2025 15:39:49
+
+newmtl black0
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 0.0039 0.0039 0.0039
+	Ks 0.5176 0.5176 0.5176
+	Ke 0.0000 0.0000 0.0000
+	map_Ka black0.jpg
+	map_Kd black0.jpg
+
+newmtl black1
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 0.0039 0.0039 0.0039
+	Ks 0.5176 0.5176 0.5176
+	Ke 0.0000 0.0000 0.0000
+	map_Ka black1.jpg
+	map_Kd black1.jpg
+
+newmtl yellow0
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.6667 0.0000
+	Ks 1.0000 0.6667 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka yellow0.jpg
+	map_Kd yellow0.jpg
+
+newmtl green0
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 0.0000 0.2471 0.0000
+	Ks 0.0000 0.2471 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka green0.jpg
+	map_Kd green0.jpg
+
+newmtl orange0
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.1647 0.0000
+	Ks 1.0000 0.1647 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka orange0.jpg
+	map_Kd orange0.jpg
+
+newmtl yellow1
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.6667 0.0000
+	Ks 1.0000 0.6667 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka yellow1.jpg
+	map_Kd yellow1.jpg
+
+newmtl orange1
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.1647 0.0000
+	Ks 1.0000 0.1647 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka orange1.jpg
+	map_Kd orange1.jpg
+
+newmtl yellow2
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.6667 0.0000
+	Ks 1.0000 0.6667 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka yellow2.jpg
+	map_Kd yellow2.jpg
+
+newmtl orange2
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.1647 0.0000
+	Ks 1.0000 0.1647 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka orange2.jpg
+	map_Kd orange2.jpg
+
+newmtl yellow3
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.6667 0.0000
+	Ks 1.0000 0.6667 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka yellow3.jpg
+	map_Kd yellow3.jpg
+
+newmtl black2
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 0.0039 0.0039 0.0039
+	Ks 0.5176 0.5176 0.5176
+	Ke 0.0000 0.0000 0.0000
+	map_Ka black2.jpg
+	map_Kd black2.jpg
+
+newmtl black3
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 0.0039 0.0039 0.0039
+	Ks 0.5176 0.5176 0.5176
+	Ke 0.0000 0.0000 0.0000
+	map_Ka black3.jpg
+	map_Kd black3.jpg
+
+newmtl yellow4
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.6667 0.0000
+	Ks 1.0000 0.6667 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka yellow4.jpg
+	map_Kd yellow4.jpg
+
+newmtl green1
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 0.0000 0.2471 0.0000
+	Ks 0.0000 0.2471 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka green1.jpg
+	map_Kd green1.jpg
+
+newmtl orange3
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.1647 0.0000
+	Ks 1.0000 0.1647 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka orange3.jpg
+	map_Kd orange3.jpg
+
+newmtl yellow5
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.6667 0.0000
+	Ks 1.0000 0.6667 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka yellow5.jpg
+	map_Kd yellow5.jpg
+
+newmtl orange4
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.1647 0.0000
+	Ks 1.0000 0.1647 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka orange4.jpg
+	map_Kd orange4.jpg
+
+newmtl yellow6
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.6667 0.0000
+	Ks 1.0000 0.6667 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka yellow6.jpg
+	map_Kd yellow6.jpg
+
+newmtl orange5
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.1647 0.0000
+	Ks 1.0000 0.1647 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka orange5.jpg
+	map_Kd orange5.jpg
+
+newmtl yellow7
+	Ns 20.0855
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 0.6667 0.0000
+	Ks 1.0000 0.6667 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka yellow7.jpg
+	map_Kd yellow7.jpg

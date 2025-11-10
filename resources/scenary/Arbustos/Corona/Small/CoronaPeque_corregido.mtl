@@ -1,0 +1,24 @@
+# Blender 4.3.2 MTL File: 'None'
+# www.blender.org
+
+newmtl vray_Material__12
+Ns 32.142895
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Pyrrosia_Lingua_Box_Hedge_bark.jpeg
+map_Ks Pyrrosia_Lingua_Box_Hedge_bark_Gloss.jpeg
+map_Bump Pyrrosia_Lingua_Box_Hedge_bark_Normal.jpeg
+
+newmtl vray_Material__13
+Ns 40.714287
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Pyrrosia_Lingua_Leaf.jpeg
+map_Ks Pyrrosia_Lingua_Leaf_Gloss.jpeg
+map_d Pyrrosia_Lingua_Leaf_Opacity.jpeg
+map_Bump Pyrrosia_Lingua_Leaf_Normal.jpeg

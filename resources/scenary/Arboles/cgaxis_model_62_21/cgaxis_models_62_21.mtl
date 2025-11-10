@@ -1,0 +1,35 @@
+# 3ds Max Wavefront OBJ Exporter v0.97b - (c)2007 guruware
+# File Created: 10.11.2015 13:47:19
+
+newmtl cgaxis_models_62_21_01
+	Ns 10.000000
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.588000 0.588000 0.588000
+	Kd 0.500000 0.500000 0.500000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.000000 0.000000 0.000000
+	map_Ka cgaxis_models_62_21_01.jpg
+	map_Kd cgaxis_models_62_21_01.jpg
+	map_bump cgaxis_models_62_21_01_bump.jpg
+	bump cgaxis_models_62_21_01_bump.jpg
+
+newmtl cgaxis_models_62_21_02
+	Ns 10.000000
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.588000 0.588000 0.588000
+	Kd 0.500000 0.500000 0.500000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.000000 0.000000 0.000000
+	map_Ka cgaxis_models_62_21_02.jpg
+	map_Kd cgaxis_models_62_21_02.jpg
+	map_d cgaxis_models_62_21_02_opacity.jpg
+	map_bump cgaxis_models_62_21_02_bump.jpg
+	bump cgaxis_models_62_21_02_bump.jpg
